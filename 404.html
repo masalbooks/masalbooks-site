@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base id="site-base" href="/">
+  <script>
+    (function () {
+      var base = document.getElementById("site-base");
+      if (window.location.hostname.endsWith("github.io")) {
+        base.setAttribute("href", "/masalbooks-site/");
+      } else if (window.location.protocol === "file:") {
+        base.setAttribute("href", window.location.href.replace(/404\.html.*$/, ""));
+      }
+    })();
+  </script>
+  <title>Page Not Found — Masal Books</title>
+  <meta name="description" content="This page could not be found on the Masal Books website. Head back to the home page to see what's coming soon: new and used children's books for little ones.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://masalbooks.com/404.html">
+  <meta name="theme-color" content="#9a4e36">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/images/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__badge" src="assets/images/badge-terracotta.png" alt="" width="48" height="48">
+        <img class="brand__wordmark" src="assets/images/wordmark-cream.png" alt="Masal Books" width="650" height="97">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="site-nav__link" href="pages/privacy/index.html">Privacy</a>
+        <a class="site-nav__link site-nav__link--button" href="pages/newsletter/index.html">Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="not-found" aria-labelledby="not-found-title">
+      <div class="container">
+        <div class="not-found__art">
+          <svg class="hero__deco hero__deco--star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.1 5.9 20.6l1.4-6.8L2.2 9.2l6.9-.7L12 2.2z"/>
+          </svg>
+          <svg class="hero__deco hero__deco--sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2c.7 5.6 2.4 7.3 8 8-5.6.7-7.3 2.4-8 8-.7-5.6-2.4-7.3-8-8 5.6-.7 7.3-2.4 8-8z"/>
+          </svg>
+          <span class="hero__deco hero__deco--dot" aria-hidden="true"></span>
+          <span class="hero__deco hero__deco--dot-small" aria-hidden="true"></span>
+          <img class="not-found__badge" src="assets/images/badge-terracotta.png" alt="Masal Books lamb mascot badge" width="128" height="128">
+        </div>
+        <h1 id="not-found-title">Page not found</h1>
+        <p>Sorry, we couldn't find that page. It may have moved, or the link may be wrong.</p>
+        <a class="button button--primary" href="index.html">Back to home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="index.html">
+          <img class="brand__badge" src="assets/images/badge-olive.png" alt="" width="56" height="56">
+          <img class="brand__wordmark" src="assets/images/wordmark-dark.png" alt="Masal Books" width="650" height="97">
+        </a>
+        <p class="site-footer__tagline">Stories for little ones. New &amp; used children's books for ages 0–15.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Footer navigation">
+        <h2 class="site-footer__heading">Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/newsletter/index.html">Newsletter</a></li>
+          <li><a href="pages/privacy/index.html">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__contact">
+        <h2 class="site-footer__heading">Contact</h2>
+        <p>Questions or book requests? We'd love to hear from you.</p>
+        <p><a href="pages/privacy/index.html#contact">Contact us</a></p>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© 2026 Masal Books</p>
+      <p>Stories for little ones</p>
+    </div>
+  </footer>
+</body>
+</html>

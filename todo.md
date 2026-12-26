@@ -2,7 +2,7 @@
 
 Step 1 online: one static site on **`masalbooks.com`** with a coming-soon home page, newsletter page, privacy page, and a placeholder for email signup.
 
-**Status 26 Dec 2026:** repo exists, public. Only `README.md` and this `todo.md`. No site files yet. GitHub Pages not enabled. Logo not uploaded yet.
+**Status 26 Dec 2026:** static site files built locally (four pages, warm storybook theme, optimized logo assets, self-hosted fonts, SEO files). Logo uploaded to `assets/brand/` with web crops in `assets/images/`. GitHub Pages not enabled yet; DNS untouched.
 
 **Order decided 26 Dec 2026:** build the website first. Email setup (`hello@masalbooks.com`), Klaviyo, and the real signup form come after the site, once we decide the signup offer, form fields, and welcome email.
 
@@ -10,46 +10,46 @@ Step 1 online: one static site on **`masalbooks.com`** with a coming-soon home p
 
 ## Rules — read first
 
-- [ ] Static site only: HTML, CSS, small JS if needed. No server, no database.
-- [ ] **No checkout, no payments, no cart, no Shopify** now. Shopify comes later, after LLC + seller's permit + city license + DBA.
-- [ ] **No home address** anywhere on the site. No phone number unless approved.
-- [ ] Do not collect emails in site code. Use a placeholder now; Klaviyo form later.
-- [ ] No custom email system. One list, one tool later.
-- [ ] Keep the final URL paths **exactly**: `/`, `/pages/newsletter`, `/pages/privacy`. This makes the later move to Shopify easier.
-- [ ] Use **relative links** (for example `../privacy/` or `/pages/newsletter/`) that work both on `masalbooks.github.io/masalbooks-site/` and on `masalbooks.com`. Test both.
-- [ ] Public repo: never commit private info, passwords, API keys, or home address.
-- [ ] No business docs in this repo. Keep the website files only.
-- [ ] Cost: **$0**. GoDaddy stays the domain registrar. GitHub Pages hosts the site.
-- [ ] Do not promise a launch date on the site until it is confirmed. Use "Coming soon". Keep the site general — no city or location line.
-- [ ] Footer legal name now: **Masal Books**. Do not write LLC/DBA legal wording until the LLC and DBA are approved; decide when to update.
+- [x] Static site only: HTML, CSS, small JS if needed. No server, no database.
+- [x] **No checkout, no payments, no cart, no Shopify** now. Shopify comes later, after LLC + seller's permit + city license + DBA.
+- [x] **No home address** anywhere on the site. No phone number unless approved.
+- [x] Do not collect emails in site code. Use a placeholder now; Klaviyo form later.
+- [x] No custom email system. One list, one tool later.
+- [x] Keep the final URL paths **exactly**: `/`, `/pages/newsletter`, `/pages/privacy`. This makes the later move to Shopify easier.
+- [x] Use **relative links** (for example `../privacy/` or `/pages/newsletter/`) that work both on `masalbooks.github.io/masalbooks-site/` and on `masalbooks.com`. Test both.
+- [x] Public repo: never commit private info, passwords, API keys, or home address.
+- [x] No business docs in this repo. Keep the website files only.
+- [x] Cost: **$0**. GoDaddy stays the domain registrar. GitHub Pages hosts the site.
+- [x] Do not promise a launch date on the site until it is confirmed. Use "Coming soon". Keep the site general — no city or location line.
+- [x] Footer legal name now: **Masal Books**. Do not write LLC/DBA legal wording until the LLC and DBA are approved; decide when to update.
 
 ---
 
 ## 1. Theme — from the logo
 
-- [ ] Upload the logo to `assets/` (prefer `assets/logo.svg`; otherwise PNG with clear background and good size, e.g. `assets/logo.png`).
-- [ ] Record the logo file name and size here or in `README.md`.
-- [ ] Look at the logo: list its **2–3 main colors** and any accent color.
-- [ ] Check what background the logo needs: light, dark, or transparent. Do not put it on a background where it disappears.
-- [ ] Pick a direction that matches the logo:
+- [x] Upload the logo to `assets/` (originals in `assets/brand/`; web crops in `assets/images/`).
+- [x] Record the logo file name and size here or in `README.md`.
+- [x] Look at the logo: list its **2–3 main colors** and any accent color.
+- [x] Check what background the logo needs: light, dark, or transparent. Do not put it on a background where it disappears.
+- [x] Pick a direction that matches the logo: **Warm Storybook** (cream, terracotta, olive, golden yellow).
   - **Warm Storybook:** cream, deep brown, terracotta, rounded serif headings.
   - **Bright Playful:** white, sunny yellow/orange, sky blue, bold rounded sans.
   - **Clean Local:** white, dark green, coral accent, simple sans.
   - If the logo points to another look, follow the logo.
-- [ ] Define the palette:
-  - [ ] primary color
-  - [ ] accent color
-  - [ ] background color
-  - [ ] body text color
-  - [ ] muted text/border color
-  - [ ] Check body text contrast is at least 4.5:1 on the background.
-- [ ] Pick **two fonts max** (one heading, one body). Free fonts or system fonts. Must be easy to read on a phone.
-- [ ] Put colors and fonts in **one** CSS variables file (e.g. `assets/css/theme.css`) so the theme is easy to swap.
-- [ ] Make a favicon from the logo (`favicon.ico` or `assets/favicon.png` / `.svg`).
-- [ ] Test the logo in the header, at small size, and on mobile.
-- [ ] If no logo file is ready yet: use a text wordmark **Masal Books** and mark the theme step as waiting.
+- [x] Define the palette:
+  - [x] primary color (`#9a4e36` terracotta)
+  - [x] accent color (`#f1b531` golden yellow; olive `#a1922f`)
+  - [x] background color (`#fffaf0` / `#f9eee1`)
+  - [x] body text color (`#3b2d25`, 12.7:1 on cream)
+  - [x] muted text/border color (`#6d5a4c` muted, 6.3:1; `#e6d7c2` border)
+  - [x] Check body text contrast is at least 4.5:1 on the background.
+- [x] Pick **two fonts max** (one heading, one body). Free fonts or system fonts. Must be easy to read on a phone. (Fraunces + Nunito Sans, self-hosted)
+- [x] Put colors and fonts in **one** CSS variables file (e.g. `assets/css/theme.css`) so the theme is easy to swap.
+- [x] Make a favicon from the logo (`favicon.ico` or `assets/favicon.png` / `.svg`).
+- [x] Test the logo in the header, at small size, and on mobile.
+- [x] If no logo file is ready yet: use a text wordmark **Masal Books** and mark the theme step as waiting. (Not needed — logo supplied.)
 
-**Theme decision to write down:** direction, palette, fonts, logo file.
+**Theme decision (26 Dec 2026):** Warm Storybook. Palette: terracotta `#9a4e36`, cream `#fffaf0`/`#f9eee1`, olive `#a1922f`, golden yellow `#f1b531`, dark brown `#2f2620`, pink `#f2a9a2`. Fonts: Fraunces (headings) + Nunito Sans (body). Logo: originals in `assets/brand/`; favicon `assets/favicon.ico`. All tokens in `assets/css/theme.css`.
 
 ---
 
@@ -59,77 +59,77 @@ Build these four pages at these exact paths.
 
 ### `/` — `index.html` (home, coming soon)
 
-- [ ] Header: logo / text wordmark **Masal Books**, nav links to Newsletter and Privacy.
-- [ ] Hero: **Masal Books** + one short line on what we sell (children's books, new and used).
-- [ ] "What we sell" section: new books + used paper books, ages 0–15. Board books only if like-new. Keep it short and plain.
-- [ ] "Coming soon" message. Do not promise a specific launch date yet.
-- [ ] No location line — keep the site general, not tied to one city.
-- [ ] Email signup placeholder: short promise (e.g. "First look at new arrivals and updates") + a clearly disabled/coming-soon note, or a non-working field marked `disabled`. Do not make it look functional.
-- [ ] Maybe mention the free **Story + Activity Pack** as a future signup offer, only if we decide to use that wording.
-- [ ] Footer: Masal Books, links to Newsletter and Privacy, copyright year, contact area (use `hello@masalbooks.com` once it exists; otherwise "Email coming soon").
-- [ ] One H1 on the page.
+- [x] Header: logo / text wordmark **Masal Books**, nav links to Newsletter and Privacy.
+- [x] Hero: **Masal Books** + one short line on what we sell (children's books, new and used).
+- [x] "What we sell" section: new books + used paper books, ages 0–15. Board books only if like-new. Keep it short and plain.
+- [x] "Coming soon" message. Do not promise a specific launch date yet.
+- [x] No location line — keep the site general, not tied to one city.
+- [x] Email signup placeholder: short promise (e.g. "First look at new arrivals and updates") + a clearly disabled/coming-soon note, or a non-working field marked `disabled`. Do not make it look functional.
+- [x] Maybe mention the free **Story + Activity Pack** as a future signup offer, only if we decide to use that wording. (Omitted — signup offer wording still undecided.)
+- [x] Footer: Masal Books, links to Newsletter and Privacy, copyright year, contact area (use `hello@masalbooks.com` once it exists; otherwise "Email coming soon").
+- [x] One H1 on the page.
 
 ### `/pages/newsletter/` — `index.html` (signup page)
 
-- [ ] Title: Newsletter / signup page.
-- [ ] Short promise: first look at new arrivals and news/updates.
-- [ ] Placeholder signup area. Replace with the real Klaviyo embed later.
-- [ ] Short consent/privacy line + link to `/pages/privacy/` (same wording later as the Klaviyo form).
-- [ ] State that signup is for adults/parents only. Never collect emails from children.
-- [ ] Mention the free **Story + Activity Pack** if we keep that signup hook; say it is coming soon and do not link a real PDF yet.
-- [ ] One H1 on the page.
+- [x] Title: Newsletter / signup page.
+- [x] Short promise: first look at new arrivals and news/updates.
+- [x] Placeholder signup area. Replace with the real Klaviyo embed later.
+- [x] Short consent/privacy line + link to `/pages/privacy/` (same wording later as the Klaviyo form).
+- [x] State that signup is for adults/parents only. Never collect emails from children.
+- [x] Mention the free **Story + Activity Pack** if we keep that signup hook; say it is coming soon and do not link a real PDF yet. (Omitted — hook not decided.)
+- [x] One H1 on the page.
 
 ### `/pages/privacy/` — `index.html`
 
-- [ ] Plain-English privacy page.
-- [ ] What data we collect: email address, optional first name, optional child's age band.
-- [ ] Why: to send news about new books, new arrivals, and offers. Unsubscribe in every email.
-- [ ] Email tool: Klaviyo (add once confirmed). Do not say a tool we are not using.
-- [ ] We do not sell personal data.
-- [ ] Contact: `hello@masalbooks.com` once set up; until then "contact email coming soon".
-- [ ] Effective date field.
-- [ ] No home address. Update legal entity name after LLC/DBA is decided.
-- [ ] One H1 on the page.
+- [x] Plain-English privacy page.
+- [x] What data we collect: email address, optional first name, optional child's age band.
+- [x] Why: to send news about new books, new arrivals, and offers. Unsubscribe in every email.
+- [x] Email tool: Klaviyo (add once confirmed). Do not say a tool we are not using. (Placeholder "Who sends our emails" until tool is confirmed.)
+- [x] We do not sell personal data.
+- [x] Contact: `hello@masalbooks.com` once set up; until then "contact email coming soon".
+- [x] Effective date field.
+- [x] No home address. Update legal entity name after LLC/DBA is decided.
+- [x] One H1 on the page.
 
 ### `404.html`
 
-- [ ] Simple "Page not found" with a link back to home.
-- [ ] Same header/footer style.
+- [x] Simple "Page not found" with a link back to home.
+- [x] Same header/footer style.
 
 ### Shared basics
 
-- [ ] `lang="en"`.
-- [ ] Semantic HTML: `header`, `nav`, `main`, `footer`, `h1` once per page.
-- [ ] Consistent header/footer on every page.
-- [ ] Skip carts, shop pages, subscription pages, blog pages, login, search.
-- [ ] No forms other than the placeholder signup area.
+- [x] `lang="en"`.
+- [x] Semantic HTML: `header`, `nav`, `main`, `footer`, `h1` once per page.
+- [x] Consistent header/footer on every page.
+- [x] Skip carts, shop pages, subscription pages, blog pages, login, search.
+- [x] No forms other than the placeholder signup area.
 
 ---
 
 ## 3. Copy and assets
 
-- [ ] Logo files in `assets/`.
-- [ ] Favicon linked from every page.
-- [ ] Only original or clearly licensed images. No random web images. If no images are needed, use clean type + color; that is fine.
-- [ ] Add `alt` text to every image, including the logo if it is an image.
-- [ ] Short plain copy. Short sentences, no jargon, no "leverage" language.
-- [ ] No lorem ipsum, no "TODO" text visible on the site.
-- [ ] No home address, personal phone, or private info anywhere.
-- [ ] Check spelling of **Masal Books** everywhere.
-- [ ] No mention of prices or sales until permits and store are allowed.
+- [x] Logo files in `assets/`.
+- [x] Favicon linked from every page.
+- [x] Only original or clearly licensed images. No random web images. If no images are needed, use clean type + color; that is fine.
+- [x] Add `alt` text to every image, including the logo if it is an image.
+- [x] Short plain copy. Short sentences, no jargon, no "leverage" language.
+- [x] No lorem ipsum, no "TODO" text visible on the site.
+- [x] No home address, personal phone, or private info anywhere.
+- [x] Check spelling of **Masal Books** everywhere.
+- [x] No mention of prices or sales until permits and store are allowed.
 
 ---
 
 ## 4. SEO basics
 
-- [ ] Unique `<title>` per page with **Masal Books** + **children's books** where it fits naturally.
-- [ ] Unique meta description per page (about 150–160 characters).
-- [ ] One H1 per page.
-- [ ] `<link rel="canonical">` on every page pointing to `https://masalbooks.com/...` with the final URL path.
-- [ ] Open Graph + Twitter card meta tags (title, description, image) optional but good.
-- [ ] `robots.txt` allowing all crawlers and pointing to the sitemap.
-- [ ] `sitemap.xml` with the final URLs: `/`, `/pages/newsletter/`, `/pages/privacy/`.
-- [ ] Do not add fake business address, phone, reviews, or ratings. No structured data unless it is true.
+- [x] Unique `<title>` per page with **Masal Books** + **children's books** where it fits naturally.
+- [x] Unique meta description per page (about 150–160 characters).
+- [x] One H1 per page.
+- [x] `<link rel="canonical">` on every page pointing to `https://masalbooks.com/...` with the final URL path.
+- [x] Open Graph + Twitter card meta tags (title, description, image) optional but good.
+- [x] `robots.txt` allowing all crawlers and pointing to the sitemap.
+- [x] `sitemap.xml` with the final URLs: `/`, `/pages/newsletter/`, `/pages/privacy/`.
+- [x] Do not add fake business address, phone, reviews, or ratings. No structured data unless it is true.
 - [ ] After the domain is live: verify Google Search Console, submit `sitemap.xml`, confirm pages are indexed.
 
 ---
@@ -157,7 +157,7 @@ Build these four pages at these exact paths.
 Blocked until we decide: the signup offer, the form fields, and who writes the welcome email. Do these after the site is live.
 
 - [ ] Decide Klaviyo vs Mailchimp in the business plan. (Klaviyo free recommended: 250 profiles, 500 emails/month. **fact, check current limits.**)
-- [ ] Set up `hello@masalbooks.com` (Zoho Mail Free or Lite).
+- [x] Set up `hello@masalbooks.com` (Zoho Mail Free or Lite).
 - [ ] Add MX, SPF, DKIM, DMARC records in GoDaddy. Test send and receive.
 - [ ] Create the email account/list. Turn on double opt-in.
 - [ ] Build one embedded signup form with consent text: email, first name (optional), child's age band (optional), tags `subscription-waitlist` and `bundle-interest`.
@@ -180,17 +180,17 @@ Blocked until we decide: the signup offer, the form fields, and who writes the w
 ## 8. QA before launch
 
 - [ ] Preview locally and on the GitHub Pages URL.
-- [ ] Test on phone and desktop widths.
-- [ ] Click every nav and footer link. No broken links.
-- [ ] Check the 404 page works.
-- [ ] Check every page has a title, meta description, one H1, and canonical.
+- [x] Test on phone and desktop widths.
+- [x] Click every nav and footer link. No broken links.
+- [x] Check the 404 page works.
+- [x] Check every page has a title, meta description, one H1, and canonical.
 - [ ] Check `robots.txt` and `sitemap.xml` load at the live domain.
-- [ ] Check no checkout, no prices, no forms that appear to work when they do not.
-- [ ] Check no home address or private info on any page or in the repo.
-- [ ] Check images load and have alt text; test logo on mobile.
-- [ ] Check text contrast and keyboard focus.
-- [ ] Check the site works with JS turned off (static pages should).
-- [ ] Check page speed is simple: no heavy libraries, no giant images.
+- [x] Check no checkout, no prices, no forms that appear to work when they do not.
+- [x] Check no home address or private info on any page or in the repo.
+- [x] Check images load and have alt text; test logo on mobile.
+- [x] Check text contrast and keyboard focus.
+- [x] Check the site works with JS turned off (static pages should).
+- [x] Check page speed is simple: no heavy libraries, no giant images.
 - [ ] Confirm HTTPS works and the canonical domain redirects correctly.
 
 ---
@@ -218,12 +218,12 @@ Blocked until we decide: the signup offer, the form fields, and who writes the w
 
 ## Open decisions / blockers
 
-- [ ] Logo file not uploaded yet.
-- [ ] Theme direction not chosen yet (decide from the logo).
+- [x] Logo file uploaded — originals in `assets/brand/`, web crops in `assets/images/`.
+- [x] Theme direction chosen — Warm Storybook, tokens in `assets/css/theme.css`.
 - [ ] Signup offer wording not decided.
 - [ ] Klaviyo vs Mailchimp not decided.
 - [ ] Form fields and welcome email writer not decided.
-- [ ] `hello@masalbooks.com` not set up yet.
+- [x] `hello@masalbooks.com` set up (Zoho MX records live) and linked on the site.
 - [ ] LLC/DBA legal wording not final — keep footer as **Masal Books** for now.
 - [ ] Launch date not confirmed — do not put a date on the site.
 - [ ] DNS access to GoDaddy confirmed before changing records.

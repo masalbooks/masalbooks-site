@@ -1,0 +1,71 @@
+/*
+  Masal Books — theme tokens
+  All brand colors, fonts, and shared design tokens live in this one file
+  so the theme is easy to swap later.
+
+  Typefaces (self-hosted, SIL Open Font License — see assets/fonts/):
+  - Fraunces (headings)
+  - Nunito Sans (body)
+*/
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/nunito-sans-latin-variable.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light;
+
+  /* Brand palette — sampled from the Masal Books logo */
+  --color-primary: #9a4e36;        /* terracotta (wordmark, buttons) */
+  --color-primary-dark: #7d3b27;   /* hover / emphasis */
+  --color-primary-soft: #f3e1d7;   /* soft terracotta tint */
+  --color-accent: #f1b531;         /* golden yellow (hat band, star) */
+  --color-accent-soft: #fbe8bd;    /* soft golden tint */
+  --color-olive: #a1922f;          /* olive green (hat, cape) */
+  --color-olive-dark: #7f7420;
+  --color-olive-soft: #ecebd3;     /* soft olive tint */
+  --color-pink: #f2a9a2;           /* soft pink (cheeks, hooves) */
+
+  --color-bg: #fffaf0;             /* warm cream page background */
+  --color-bg-soft: #f9eee1;        /* card / soft panel cream */
+  --color-bg-dark: #2f2620;        /* deep brown (footer, dark sections) */
+  --color-bg-dark-soft: #3d322a;   /* raised surface on dark */
+
+  --color-text: #3b2d25;           /* body text — 12.7:1 on cream */
+  --color-text-muted: #6d5a4c;     /* muted text — 6.3:1 on cream */
+  --color-text-on-dark: #f7efe2;   /* cream text — 13:1 on dark brown */
+  --color-text-on-dark-muted: #d9c9b6;
+  --color-text-on-primary: #fffaf0;/* cream text — 5.7:1 on terracotta */
+
+  --color-border: #e6d7c2;
+  --color-border-strong: #d4c0a5;
+  --color-focus: #2f2620;
+  --color-focus-on-dark: #f1b531;
+
+  /* Typography */
+  --font-heading: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "Nunito Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* Layout & shape */
+  --container-width: 1120px;
+  --container-narrow: 760px;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 14px 38px rgba(47, 38, 32, 0.09);
+  --shadow-lift: 0 20px 46px rgba(47, 38, 32, 0.14);
+  --section-space: clamp(3.75rem, 8vw, 6.5rem);
+}
