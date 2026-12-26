@@ -54,4 +54,4 @@ Relative links are used throughout so the site works both at the domain root (`m
 ## Not live yet
 
 - Email signup is a disabled placeholder until the email tool and form wording are decided.
-- GitHub Pages and GoDaddy DNS still need to be configured (see `todo.md`).
+- GitHub Pages and GoDaddy DNS still need to be configured.
