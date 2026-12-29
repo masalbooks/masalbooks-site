@@ -140,9 +140,9 @@
         <div class="signup-card" role="group" aria-labelledby="signup-title">
           <h3 id="signup-title">Join the newsletter</h3>
           <p class="signup-card__text">First look at new arrivals and news from Masal Books.</p>
-          <div class="klaviyo-form-W4MZFr"></div>
+          <div class="klaviyo-form-W4MZFr" hidden></div>
           <noscript>
-            <p class="signup-card__note">The signup form needs JavaScript enabled. Please enable JavaScript to join the newsletter.</p>
+            <p class="signup-card__note">The signup form needs JavaScript enabled. You can <a href="https://manage.kmail-lists.com/subscriptions/subscribe?a=VzzqVC&amp;g=Rs5tmV" target="_blank" rel="noopener">subscribe on our signup page</a> instead.</p>
           </noscript>
           <p class="signup-card__note">By joining, you agree to receive emails from Masal Books. Read our <a href="pages/privacy/index.html">privacy policy</a>.</p>
         </div>
@@ -166,6 +166,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="pages/newsletter/index.html">Newsletter</a></li>
           <li><a href="pages/privacy/index.html">Privacy</a></li>
+          <li><a href="pages/privacy/index.html#cookies" data-cookie-settings>Cookie settings</a></li>
         </ul>
       </nav>
 
@@ -182,10 +183,6 @@
     </div>
   </footer>
 
-  <!-- Klaviyo -->
-  <script async type="text/javascript" src="https://static.klaviyo.com/onsite/js/VzzqVC/klaviyo.js?company_id=VzzqVC"></script>
-  <script type="text/javascript">
-    !function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();
-  </script>
+  <script src="assets/js/consent.js" defer></script>
 </body>
 </html>

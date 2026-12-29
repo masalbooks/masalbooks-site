@@ -54,7 +54,7 @@
         <div>
           <h1 id="page-title">Privacy Policy</h1>
           <p class="lead">Plain-English details on what we collect, why we collect it, and how to reach us.</p>
-          <p class="page-meta">Effective date: <time datetime="2026-12-26">December 26, 2026</time></p>
+          <p class="page-meta">Effective date: <time datetime="2026-12-29">December 29, 2026</time></p>
         </div>
         <div class="page-hero__badge">
           <svg class="hero__deco hero__deco--star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -87,16 +87,19 @@
             <p>We use your information to send you news about new books, new arrivals, and offers from Masal Books. Every email we send will include an unsubscribe link, so you can stop hearing from us at any time.</p>
 
             <h2>Who sends our emails</h2>
-            <p>Our newsletter is powered by Klaviyo, our email service provider. Klaviyo processes your information on our behalf to manage our subscriber list and send our emails. You can read Klaviyo's privacy policy at <a href="https://www.klaviyo.com/legal/privacy" rel="noopener">klaviyo.com/legal/privacy</a>.</p>
+            <p>Our newsletter is powered by a third-party email service provider. They process your information on our behalf to manage our subscriber list and send our emails. You can read their privacy policy at <a href="https://www.klaviyo.com/legal/privacy" rel="noopener">our email provider’s privacy policy</a>.</p>
 
             <h2>Children's privacy</h2>
             <p>Our newsletter is for adults and parents only. We do not knowingly collect personal information from children. Please do not sign up with a child's email address or send us a child's personal details.</p>
 
             <h2>What we don't do</h2>
-            <p>We do not sell your personal data. We do not share your information with anyone except Klaviyo, the email service that delivers our newsletter.</p>
+            <p>We do not sell your personal data. We do not share your information with anyone except our email service provider, who delivers our newsletter.</p>
 
-            <h2>Cookies and tracking</h2>
-            <p>We use Klaviyo to run our newsletter signup and send our emails. On the home and newsletter pages, Klaviyo's script may set cookies or similar identifiers and collect browsing or device information to show the signup form, remember your signup, and measure how our signup form and emails perform. Klaviyo may also track email opens and link clicks. We do not use advertising trackers. You can block cookies in your browser settings, but the signup form may not work properly. See Klaviyo's privacy policy above for details.</p>
+            <h2 id="cookies">Cookies and tracking</h2>
+            <p>We keep cookies to a minimum. To remember your cookie choice, we store a small preference in your browser's local storage (<code>masalbooks_cookie_consent</code>). This is essential for the site to respect your choice and does not track you.</p>
+            <p>On the home and newsletter pages, we use a third-party email service provider to show our newsletter signup form. Their script is only loaded if you click <strong>Accept</strong> or <strong>Enable signup form</strong>. If you accept, they may set the <code>__kla_id</code> cookie on masalbooks.com (which can last up to about 400 days) and store identifiers in your browser to show the signup form, remember your signup, and measure how our signup form and emails perform. They may also track email opens and link clicks. We do not use advertising trackers.</p>
+            <p>If you choose <strong>Essential only</strong>, their script is not loaded and no optional cookies are set. The signup card will still show a link to our separate signup page. That page is run by our email service provider, so their own privacy and cookie practices apply when you visit it.</p>
+            <p>You can change your cookie choice at any time using the <strong>Cookie settings</strong> link in the footer. If you reject optional cookies, the embedded signup form will not load until you enable it. You can also block or delete cookies in your browser settings, though some parts of the site may not work as intended. See our email provider’s privacy policy above for details.</p>
 
             <h2>Your choices</h2>
             <p>You can unsubscribe at any time using the link in any email we send. You can also contact us using the email address below to ask us to update or delete your information.</p>
@@ -130,6 +133,7 @@
           <li><a href="../../index.html">Home</a></li>
           <li><a href="../newsletter/index.html">Newsletter</a></li>
           <li><a href="index.html">Privacy</a></li>
+          <li><a href="#cookies" data-cookie-settings>Cookie settings</a></li>
         </ul>
       </nav>
 
@@ -145,5 +149,7 @@
       <p>Stories for little ones</p>
     </div>
   </footer>
+
+  <script src="../../assets/js/consent.js" defer></script>
 </body>
 </html>
